@@ -1,0 +1,7 @@
+main
+*.db
+*.o
+.cache/
+compile_commands.json
+sqlite-amalgamation-3500400/
+*.zip
