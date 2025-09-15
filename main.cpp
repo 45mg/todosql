@@ -223,6 +223,7 @@ static int executeSQL(const char* dir, string sql, string successMsg, string fai
         sqlite3_close(DB);
         return exit;
     }
+    /* open database, SQL to be evaluated, callback function (called with each row of output), 1st arg to callback, error msg written here */
     exit = sqlite3_exec(DB, sql.c_str(), NULL, 0, &messageError);
     handleExit(exit, messageError, successMsg, failureMsg);
     sqlite3_close(DB);
